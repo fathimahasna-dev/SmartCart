@@ -1,0 +1,21 @@
+# Database connection
+/customer/db.php
+
+# Composer dependencies
+/vendor/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local configuration
+/customer/mail_config.php
+
+# Admin setup script
+/admin/create_admin.php
+/customer/test.php
+.env
